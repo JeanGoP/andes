@@ -5,13 +5,8 @@ import image_21ef9d528d1d43ba5b2b1bc237664e05655d9db8 from 'figma:asset/21ef9d52
 import image_79e7a4d71a04d127b7e896a3d5d80c2fc1456555 from 'figma:asset/79e7a4d71a04d127b7e896a3d5d80c2fc1456555.png';
 import image_66de8aa58fc29d790f80a57776451a2aaf71934b from 'figma:asset/66de8aa58fc29d790f80a57776451a2aaf71934b.png';
 import image_be766ed63f6975135b0dae8b07983f84eb3ec518 from 'figma:asset/be766ed63f6975135b0dae8b07983f84eb3ec518.png';
-import image_66de8aa58fc29d790f80a57776451a2aaf71934b from 'figma:asset/66de8aa58fc29d790f80a57776451a2aaf71934b.png';
-import image_79e7a4d71a04d127b7e896a3d5d80c2fc1456555 from 'figma:asset/79e7a4d71a04d127b7e896a3d5d80c2fc1456555.png';
 import image_5e731d8af48781610eadbc2c3bf273d063c410a6 from 'figma:asset/5e731d8af48781610eadbc2c3bf273d063c410a6.png';
-import image_79e7a4d71a04d127b7e896a3d5d80c2fc1456555 from 'figma:asset/79e7a4d71a04d127b7e896a3d5d80c2fc1456555.png';
-import image_79e7a4d71a04d127b7e896a3d5d80c2fc1456555 from 'figma:asset/79e7a4d71a04d127b7e896a3d5d80c2fc1456555.png';
 import image_c42369aa8171c4181584d11c55f954ee8bc00eeb from 'figma:asset/c42369aa8171c4181584d11c55f954ee8bc00eeb.png';
-import image_79e7a4d71a04d127b7e896a3d5d80c2fc1456555 from 'figma:asset/79e7a4d71a04d127b7e896a3d5d80c2fc1456555.png';
 import image_092ea0f40e8090e9fc98a6cffa59bd4229b6bd00 from 'figma:asset/092ea0f40e8090e9fc98a6cffa59bd4229b6bd00.png';
 import React, { useState } from 'react'
 
